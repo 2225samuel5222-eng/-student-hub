@@ -1,4 +1,12 @@
 import streamlit as st
+st.markdown("""
+<style>
+.stApp {background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white;}
+[data-testid="stSidebar"] {background: #111827;}
+.stButton>button, .stDownloadButton>button {background: #00c6ff; color: white; border-radius: 12px; border: none; padding: 10px 20px; font-weight: bold;}
+h1, h2, h3 {color: white !important;}
+</style>
+""", unsafe_allow_html=True)
 
 st.title("University Student Hub")
 st.write("Past papers, notes, revision and tests in one place")
