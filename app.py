@@ -18,7 +18,8 @@ elif menu == "Past Papers":
     unit = st.selectbox("Choose unit", ["Programming", "Mathematics", "Database", "Networking"])
     year = st.selectbox("Choose year", ["2025", "2024", "2023", "2022"])
     st.write(f"{unit} past paper - {year}")
-    st.button("Download Paper")
+    with open("SMA 103 TAKEAWAY CAT.pdf", "rb") as f:
+        st.download_button("Download SMA 103 CAT", f, file_name="SMA 103 TAKEAWAY CAT.pdf")
 
 elif menu == "Notes":
     st.header("Notes")
